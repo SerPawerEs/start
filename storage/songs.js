@@ -1,6 +1,6 @@
 // Songs MP3 list
 const songsnames = [
-    'M.A.I', 'Dandelions', 'Mi corazon es tuyo', 'Hadal Ahbek', 'I wanna be yours', 'A vos'
+    'M.A.I', 'Dandelions', 'Mi corazon es tuyo', 'Hadal Ahbek', 'I wanna be yours', 'A vos', 'OLIMPO'
 ];
 const songsmp3 = songsnames.map(song => 'audios/' + song + '.mp3');
 const songsloaded = [];

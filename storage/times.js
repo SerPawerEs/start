@@ -60,12 +60,12 @@ function actualizarContador() {
     timer1.innerHTML = `<br> ${dia-1}/${mes}/${año} <br>Hora: ${hora-1}:${min-1}:${seg-1}`;
     titulo('<strong>⌛ Fecha actual</strong>', timer1);
 
-    if (objetivo1) {
+    /*if (objetivo1) {
         timer2.innerHTML = `<br>Hace ${objetivo1} dias <br>${hora-1} horas <br>${min-1} minutos <br>${seg-1} segundos`;
     }else{
         timer2.innerHTML = `<br>Ya llegó la fecha!`;
     }
-    titulo('<strong>⌛ Estamos juntos</strong> 🍃', timer2);
+    titulo('<strong>⌛ Estamos juntos</strong> 🍃', timer2);*/
 
     if (objetivo2 >= 0) {
         timer3.innerHTML = `<br>Faltan ${objetivo2} dias <br>${horaa} horas <br>${mina} minutos <br>${sega} segundos`;
